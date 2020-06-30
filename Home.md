@@ -1,0 +1,1 @@
+The illiad-pages wiki serves to collect necessary information (brand standards such as menu color and font) and useful links
