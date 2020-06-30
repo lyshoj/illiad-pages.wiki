@@ -1,3 +1,7 @@
+- [Brand Standards](#brand-standards)
+- [Website Colors](#website-colors)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 # Brand Standards
 ![](http://omc.loyno.edu/sites/omc.loyno.edu/files/images/LoyolaColors.png)
 # Website Colors
