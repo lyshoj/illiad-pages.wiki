@@ -10,6 +10,7 @@
 * Menu: F4AA00, 000000 text
 * Highlighted Menu: FFC642, 000000 text (not brand standard!)
 * Responsive Menu: FFFFFF background, 660000 text
+* Headings and Links: E5554F
 
 # Fonts
 
