@@ -16,3 +16,4 @@
 
 * Headings: font-family: "Duplicate Ionic Web",Georgia,Times,serif;
 * Menu Links: font-family: "Duplicate Ionic Web",Georgia,Times,serif;
+* Body: font-family: "proxima-nova","Helvetica Neue",Arial,sans-serif;
