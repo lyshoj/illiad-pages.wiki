@@ -14,4 +14,5 @@
 
 # Fonts
 
-???
+* Headings: font-family: "Duplicate Ionic Web",Georgia,Times,serif;
+* Menu Links: font-family: "Duplicate Ionic Web",Georgia,Times,serif;
